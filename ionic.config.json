@@ -1,0 +1,7 @@
+{
+  "name": "BovWeightCR_App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
